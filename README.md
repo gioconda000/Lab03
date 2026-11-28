@@ -1,0 +1,19 @@
+# Работа 3. Ввод и вывод данных
+
+Коноплин Дмитрий, бОТИ-261 · Вариант 14.
+
+## Условие
+
+По введённой положительной частоте процессора в ГГц найти длительность такта в секундах и наносекундах.
+
+[Открыть блок-схему в draw.io](https://app.diagrams.net/?dark=auto#R7Zlbb5swFMc/DdL2sArsXB9DLtvDJk3KpG2PDjhg1WBknCbdp5+vYJJ2S9JKSavQyrL/Pr5g/87BhABOi92aUByAMGFFxXFd4zSAswCANaK11EEA50E4kQbqH05TgjKOClkg1rBCGf4UKksQlqjARg1mYTDuqTSOdToKZlEw0nrcd7pUpjo/0+lcK5Gz1LVy1LZhqNNJR9mboptosfvMUZV/YymmUkl3Zl4D2DNTTR+NMB4CI2Tc3VHYCkvyx95Q5NQNSXFtNSMJxqggVVdMWFniRHQ0xDnbds3WjKYdQS1nZxpKWCaI4gOznyQVuVFHYNjqXzDJcjdyNBibmgI5Y9txnaOUbT3pcBndYnLGxLPV7YpPMaUeGXacACxOb9vcJseleHl36LA7O0ItHt3ScrYpU81/FMAY8cTufl92GUs3oVNGGde2cN1Tf1Lf5kTgZYUSZbmVyEktFwW1vdSCs3vsNQT6amrcHkZ3qrM1K4UdNHJlr22kL6svUEGognjCCaKqQzkJUmZqwrJk7u4B0Y3vkTPnRtKBhp5Lxdb/TCPMBd55q/Tv5fY8DrMCC/4oy7nH4GBk+t22vIKe1eww/dDurvVKaIvIekvW9HwsAtLGUnAyLKtjYJHeU6mstEKUYsp0WIRxhTmRU8V8v+57WxHXZo/Duwg8gZa+3hxaJh43Ad4P5Dr8A0PawkV6jzqVDo57Ssg81OncPRmGHtL+iHPvMQLd6MBmxtClsnZwNdhHPXhB7pPTguRTUfHNofujS4ZhqIFv4oBrjig9j7a+XkfZSxjZzQHhh7XKTkEQD5UeBnOguozHHwMwoHJV4xWXuUzl9sZuxvDz81eY0/pq+Ab9wQX5Tm9x/by4LrmK/xvdX+hJ+87RfWq8imNciRNAdyK/iBPg20lYYz3xzh4zD+vrOQz0RuCSnNjJ4DTbf/M8JIdteII7b1oeTKqHpS0yLnKWsRLReavG3TNFa/OVscrS44GEy3SiXqRlcUVZcm+kBaGnkwb3SFNlilaYxii5z/S0ngrgeEfELx3n+7b0u5mb3B+vShV/2/syCyMQz7DovGj4aJ5HGscUCfLQ3ajLYBOdh83qhs3R2CTvEBtwHjbJDZujsUnfITbwPGzSGzZHY4PfLDba5pmfrm177xtB9zuHrHWfOkyFbaC/lmjlLw==)
+
+![Блок-схема](flowchart.png)
+
+## Контрольный пример
+
+Ввод `2`. Длительность такта `5e-10 с = 0.5 нс`.
+
+## Практические задания
+
+`practice.c` содержит отдельные функции для операций над целыми числами, пересчёта дюймов и разбора трёхзначного числа. В упражнении на деление первое число вводится ненулевым.
